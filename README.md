@@ -8,7 +8,9 @@ Rather than simply memorizing historical dates and names, players step into hist
 
 The name RAS carries multiple meanings:
 
-Identity: Who are you, and where do you come from? Leadership: The head, leader, or person who takes responsibility. History: A historical Ethiopian title associated with leadership and authority. 
+Identity: Who are you, and where do you come from? 
+Leadership: The head, leader, or person who takes responsibility. 
+History: A historical Ethiopian title associated with leadership and authority. 
 
 The game aims to make history more engaging, meaningful, and accessible, especially for the younger generation.
 
@@ -32,7 +34,9 @@ The Aksumite civilization and its connections. The Zagwe dynasty and the legacy 
 
 Historical narratives will be reviewed carefully, with attention to different communities, religions, cultures, and historical perspectives.
 
-🛠️ Technologies Technology Purpose Java Core object-oriented programming implementation Java Swing Planned desktop graphical interface JUnit 5 Planned unit testing HTML, CSS, JavaScript Current browser-based prototype Git & GitHub Version control and collaboration 
+🛠️ Technologies 
+
+Technology Purpose Java Core object-oriented programming implementation Java Swing Planned desktop graphical interface JUnit 5 Planned unit testing HTML, CSS, JavaScript Current browser-based prototype Git & GitHub Version control and collaboration 
 
 The browser prototype demonstrates the gameplay concept. The Java core provides a starting point for the object-oriented implementation. These are separate parts of the development work.
 
@@ -40,7 +44,10 @@ The browser prototype demonstrates the gameplay concept. The Java core provides 
 
 The project is designed to demonstrate key OOP principles:
 
-Encapsulation: Protecting player and game data through controlled access. Inheritance: Creating specialized challenge types from a common challenge class. Polymorphism: Allowing different challenge types to implement their own behavior. Abstraction: Defining essential game operations while hiding implementation details. Composition: Combining player profiles, challenges, and missions into a complete game experience. 🚀 Current Development Status 
+Encapsulation: Protecting player and game data through controlled access. 
+Inheritance: Creating specialized challenge types from a common challenge class. Polymorphism: Allowing different challenge types to implement their own behavior. Abstraction: Defining essential game operations while hiding implementation details. Composition: Combining player profiles, challenges, and missions into a complete game experience. 
+
+🚀 Current Development Status 
 
 The initial prototype includes:
 
@@ -66,7 +73,15 @@ javac -d out src/ras/core/*.java java -cp out ras.core.RasDemo 👥 Project Team
 
 Group 9 – Software Engineering
 
-No. Member 1 Lakin Awel 2 Leulseged Degu 3 Nathan Getachew 4 Rediet Tesfaye 5 Rediet Worku 6 Rekik Ketema 🌱 Future Vision 
+No. Member 
+1 Lakin Awel 
+2 Leulseged Degu 
+3 Nathan Getachew 
+4 Rediet Tesfaye 
+5 Rediet Worku 
+6 Rekik Ketema 
+
+🌱 Future Vision 
 
 RAS Game is envisioned as an expanding historical adventure where players can explore different eras, meet historical characters, investigate events, and connect with the diverse heritage of Ethiopia and the Horn.
 
@@ -79,5 +94,3 @@ History is more than something to study for an examination. It is part of unders
 RAS Game — Discover the past. Understand your identity. Shape your legacy.
 
 Developed as an Object-Oriented Programming course project.
-
-0
